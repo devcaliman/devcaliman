@@ -43,5 +43,5 @@ Estou sempre buscando aprender, experimentar novas tecnologias e evoluir como pr
 
 ## Contato
 
+- **E-mail:** [dev.vitorrcaliman@gmail.com](mailto:dev.vitorrcaliman@gmail.com)
 - **LinkedIn:** [Vitor Schmidt](https://www.linkedin.com/in/dev-vitorrcaliman/)
-- **GitHub:** [@devcaliman](https://github.com/devcaliman)
